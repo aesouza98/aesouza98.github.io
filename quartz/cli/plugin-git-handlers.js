@@ -26,10 +26,15 @@ const INTERNAL_EXPORTS = new Set(["manifest", "default"])
 
 const execAsync = promisify(execCb)
 
-async function cloneWithSubdirAsync({ url, ref, subdir, pluginDir }) {
+async function cloneWithSubdirAsync({ url, ref, commit, subdir, pluginDir }) {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "quartz-plugin-"))
   try {
-    if (ref) {
+    if (commit && commit !== "unknown") {
+      // Commit fixado no lockfile: `git clone --branch` não aceita SHA, mas `git fetch` sim.
+      await execAsync("git init", { cwd: tmpDir })
+      await execAsync(`git fetch --depth 1 "${url}" ${commit}`, { cwd: tmpDir })
+      await execAsync("git checkout FETCH_HEAD", { cwd: tmpDir })
+    } else if (ref) {
       await execAsync(`git clone --depth 1 --branch ${ref} "${url}" "${tmpDir}"`)
     } else {
       await execAsync(`git clone --depth 1 "${url}" "${tmpDir}"`)
@@ -836,6 +841,7 @@ export async function handlePluginInstallUnified({
             await cloneWithSubdirAsync({
               url: entry.resolved,
               ref: entry.ref,
+              commit: entry.commit,
               subdir: entry.subdir,
               pluginDir,
             })
@@ -1103,6 +1109,7 @@ export async function handlePluginInstallUnified({
             await cloneWithSubdirAsync({
               url: entry.resolved,
               ref: entry.ref,
+              commit: entry.commit,
               subdir: entry.subdir,
               pluginDir,
             })
