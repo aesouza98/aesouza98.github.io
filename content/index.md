@@ -17,3 +17,8 @@ enableToc: true
 
 ## Mapa de Conteúdos
 - [[Sobre Mim]]
+- [[Outer Wilds]]
+- [[Inércia e quando escolhas passam a valer]]
+- [[Delegar autoconhecimento é abrir mão de sua essência]]
+- [[12-factor applications]]
+- [[Gestão de Conhecimento Pessoal]]

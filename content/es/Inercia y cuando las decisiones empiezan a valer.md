@@ -35,7 +35,7 @@ Ese mismo conocimiento nos hace sentir consuelo en el ciclo; al fin y al cabo, �
 
 Vivir una vida dejándose llevar de una cosa a otra, sin intervenir, sin tomar una decisión, sin mirar el presente y el futuro y preguntarse «¿de verdad es esto lo que voy a vivir el resto de mi vida?» es cómodo. Al fin y al cabo, somos guiados en una dirección, sea por nuestros padres o por la vida, hasta cierto punto, pero llega un momento en que necesitamos [[es/Delegar el autoconocimiento es renunciar a tu esencia|pensar y actuar por nosotros mismos]]. ¿Y ahora? ¿Voy a seguir viviendo y actuando como los demás esperan, o voy a asumir el control y vivir para mis valores y objetivos?
 
-Aquí tenemos una elección alternativa: conformarnos con el bucle. Entender que 'it is what it is' (es lo que hay), y que no tenemos importancia ni valor suficientes para hacer algo que realmente tenga valor. Podemos seguir viviendo, aceptando, fingiendo y siguiendo. Día tras día. Mes tras mes. Año tras año. Basta con respirar hondo y continuar.
+Aquí tenemos una decisión alternativa: conformarnos con el bucle. Entender que 'it is what it is' (es lo que hay), y que no tenemos importancia ni valor suficientes para hacer algo que realmente tenga valor. Podemos seguir viviendo, aceptando, fingiendo y siguiendo. Día tras día. Mes tras mes. Año tras año. Basta con respirar hondo y continuar.
 
 Es cómodo vivir en un bucle, sin tomar decisiones, siguiendo adelante, dejando que la vida siga su rumbo... es cómodo, y peligroso. Y, en algún momento, hay que tomar una decisión.
 
@@ -62,7 +62,7 @@ Llegamos a la hoguera con nuestros amigos, nuestra música, nuestra cultura. Per
 
 Nuestros recuerdos permanecieron. Nuestro conocimiento también. El bucle terminó, pero seguimos aquí. Todavía tenemos a las otras personas que nos apoyaron y acogieron sin saber siquiera lo que de verdad estaba ocurriendo.
 
-Ahora, después de mucho tiempo, tenemos... tiempo. Podemos relajarnos, reflexionar, entender el peso de nuestras elecciones (¿o debería decir: de la elección?) y entender que el universo ya no existe - ni el propio tiempo existe - pero que nosotros todavía podemos marcar la diferencia y dar un último salto de fe hacia el recomienzo.
+Ahora, después de mucho tiempo, tenemos... tiempo. Podemos relajarnos, reflexionar, entender el peso de nuestras decisiones (¿o debería decir: de la decisión?) y entender que el universo ya no existe - ni el propio tiempo existe - pero que nosotros todavía podemos marcar la diferencia y dar un último salto de fe hacia el recomienzo.
 
 >"The pain of your absence is sharp and haunting, and I would give anything not to know it; anything but never knowing you at all (which would be worse)."
 

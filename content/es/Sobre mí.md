@@ -26,7 +26,7 @@ Una de mis mayores inspiraciones para empezar por fin a escribir, después de da
 
 Siempre he disfrutado leer lo que otras personas piensan y escriben en sus blogs. Parece haber cierta "magia" en la sencillez y la honestidad de tener un lugar propio y propicio para escribir tus pensamientos y hablar de tus intereses y hobbies.
 La filosofía de aprender en público, que consiste en compartir abiertamente tus notas y los temas que estudias, también me llamó la atención cuando la conocí.
-No creo que haya alguien interesado en escuchar lo que tengo que decir, y no me considero particularmente interesante ni superior en ningún aspecto, pero anotar y compartir lo que pasa por mi mente es algo que me cautiva. Por eso, después de años y más años posponiéndolo y con miedo de lo que pudiera pasar (y después de leer una entrada de blog en particular que me llamó mucho la atención), decidí lanzarme a ciegas.
+No creo que haya alguien interesado en escuchar lo que tengo que decir, y no me considero particularmente interesante ni superior en ningún aspecto, pero anotar y compartir lo que pasa por mi mente es algo que me cautiva. Por eso, después de años y más años posponiéndolo y con miedo de lo que pudiera pasar (y después de leer una entrada de blog en particular que me llamó mucho la atención), decidí dar un [[Inercia y cuando las decisiones empiezan a valer#Y entonces... nada (hasta que, todo)|salto de fe]].
 
 >"As a child, I considered such unknowns sinister. Now, though, I understand they bear no ill will. The universe is, and we are.
 > I am ready."

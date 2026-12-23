@@ -23,7 +23,7 @@ Nesse universo temos os mais diferentes planetas, desde lugares que podemos cham
 
 Em cada lugar iremos encontrar trechos da história de uma civilização antiga, conhecida como os ‘Nomai’, que há milhares de anos foi extinta. Nessa jornada de exploração e novos conhecimentos, iremos nos apegar aos personagens, planetas, dificuldades e ao próprio universo, enquanto buscamos uma forma de concluir a nossa busca pelo fim da história dos Nomai.
 
-‘De onde vieram?’, ‘para onde foram?’, ‘o que aconteceu com eles?’, são apenas algumas das inúmeras questões levantadas por essa obra de arte e que é respondida em um loop quase interminável de descobertas, que irão desde discussões amorosas entre dois Nomai, até ‘o que há no interior daquele cometa?’.
+‘De onde vieram?’, ‘para onde foram?’, ‘o que aconteceu com eles?’, são apenas algumas das inúmeras questões levantadas por essa obra de arte e que são respondidas em um loop quase interminável de descobertas, que irão desde discussões amorosas entre dois Nomai, até ‘o que há no interior daquele cometa?’.
 
 Outer Wilds é brilhante, lindo, instigante, e nos faz questionar toda nossa existência, enquanto assamos marshmallows em pequenas fogueiras, assistindo ao colapso da nossa realidade.
 

@@ -14,3 +14,6 @@ enableToc: true
 
 ## Mapa de contenidos
 - [[es/Sobre mí|Sobre mí]]
+- [[es/Outer Wilds|Outer Wilds]]
+- [[Inercia y cuando las decisiones empiezan a valer]]
+- [[Delegar el autoconocimiento es renunciar a tu esencia]]
