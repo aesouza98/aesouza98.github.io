@@ -34,7 +34,7 @@ Esse mesmo conhecimento nos faz sentir conforto no ciclo, afinal, que mal pode h
 
 ## Loops são confortáveis
 
-Viver uma vida se deixando levar de uma coisa a outra, sem intervir, sem tomar uma decisão, sem olhar para o presente e para o futuro e se questionar 'é isso mesmo que eu viverei para o resto da minha vida?' é confortável, afinal, somos guiados em uma direção, seja por nossos pais, ou pela vida, até um determinado ponto, mas chega um momento em que precisamos pensar e agir por nós mesmos. E agora? Eu vou seguir vivendo e agindo como as outras pessoas esperam, ou vou assumir o controle e viver para meus valores e objetivos?
+Viver uma vida se deixando levar de uma coisa a outra, sem intervir, sem tomar uma decisão, sem olhar para o presente e para o futuro e se questionar 'é isso mesmo que eu viverei para o resto da minha vida?' é confortável, afinal, somos guiados em uma direção, seja por nossos pais, ou pela vida, até um determinado ponto, mas chega um momento em que precisamos [[Delegar autoconhecimento é abrir mão de sua essência|pensar e agir por nós mesmos]]. E agora? Eu vou seguir vivendo e agindo como as outras pessoas esperam, ou vou assumir o controle e viver para meus valores e objetivos?
 
 Aqui, temos uma escolha alternativa: nos conformar com o loop. Entender que 'it is what it is' (isso é o que é), e que não temos importância ou valor suficiente para fazer algo que realmente tenha valor. Podemos continuar vivendo, aceitando, fingindo e seguindo. Dia após dia. Mês após mês. Ano após ano. Basta respirar fundo e continuar.
 
