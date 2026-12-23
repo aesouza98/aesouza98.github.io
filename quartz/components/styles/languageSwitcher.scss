@@ -46,3 +46,10 @@ body[data-slug^="en/"] .breadcrumb-element:first-child,
 body[data-slug^="es/"] .breadcrumb-element:first-child {
   display: none;
 }
+
+// As páginas iniciais das traduções são pastas (en/, es/), e o Quartz acrescenta a lista
+// automática de arquivos. Como na versão em português, fica só o mapa de conteúdos.
+body[data-slug="en/index"] .page-listing,
+body[data-slug="es/index"] .page-listing {
+  display: none;
+}
