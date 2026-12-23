@@ -203,8 +203,10 @@ plugins:
     layout:
       position: left
       priority: 10
+  # Desligado porque o tema é só escuro (ver `mode` em quartz-themes). Ligado, ele voltaria
+  # para o claro sempre que o sistema do visitante mudasse de modo.
   - source: github:quartz-community/darkmode
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30
@@ -272,6 +274,7 @@ plugins:
     enabled: true
     options:
       theme: flexoki
+      mode: dark
   - source: github:quartz-community/obsidian-plugin-excalidraw
     enabled: true
     options:
