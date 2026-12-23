@@ -703,7 +703,9 @@ export async function loadQuartzLayout(layoutOverrides?: {
 
   // Apply structural defaults
   defaultLayout.head = head
-  defaultLayout.header = defaultLayout.header ?? []
+  const LanguageSwitcherModule = await import("../../components/LanguageSwitcher")
+  const header = [LanguageSwitcherModule.default()]
+  defaultLayout.header = defaultLayout.header ?? header
   if (footer) {
     defaultLayout.footer = footer
   }
@@ -712,7 +714,7 @@ export async function loadQuartzLayout(layoutOverrides?: {
   for (const pageType of Object.keys(byPageType)) {
     const pt = byPageType[pageType]
     if (!pt.head) pt.head = head
-    if (!pt.header) pt.header = []
+    if (!pt.header) pt.header = header
     if (footer && !pt.footer) pt.footer = footer
   }
 

@@ -1,5 +1,6 @@
 import { i18n } from "../i18n"
-import { FullSlug, getFileExtension, joinSegments, pathToRoot } from "../util/path"
+import { getTranslations } from "../util/translations"
+import { FullSlug, getFileExtension, joinSegments, pathToRoot, simplifySlug } from "../util/path"
 import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/resources"
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
@@ -9,6 +10,7 @@ export default (() => {
   const Head: QuartzComponent = ({
     cfg,
     fileData,
+    allFiles,
     externalResources,
     ctx,
   }: QuartzComponentProps) => {
@@ -90,6 +92,15 @@ export default (() => {
             <meta property="twitter:url" content={socialUrl}></meta>
           </>
         )}
+
+        {cfg.baseUrl &&
+          getTranslations(fileData, allFiles).map(({ lang, slug }) => (
+            <link
+              rel="alternate"
+              hreflang={lang}
+              href={joinSegments(url.toString(), simplifySlug(slug))}
+            />
+          ))}
 
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />

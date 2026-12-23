@@ -154,6 +154,14 @@ plugins:
     enabled: true
   - source: github:quartz-community/explorer
     enabled: true
+    options:
+      # Mostra só os posts do idioma da página atual. Roda no navegador, como texto.
+      filterFn: >-
+        (node) => {
+          const lang = (slug) => (/^(en|es)(\/|$)/.exec(slug) || [])[1];
+          return node.slugSegment !== "tags" &&
+            lang(node.slugSegments[0]) === lang(document.body.dataset.slug);
+        }
     layout:
       position: left
       priority: 50

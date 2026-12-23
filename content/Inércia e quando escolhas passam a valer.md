@@ -48,7 +48,7 @@ O problema é que em um momento nós precisamos quebrar o loop, tirando o núcle
 
 Podemos continuar vivendo em loop, para sempre e sempre. Ou podemos remover o núcleo, quebrar o ciclo e dar o próximo (e possivelmente último) passo.
 
-Essa é uma decisão importante, e que deve ser tomada no momento certo. Um passo em falso e tudo se acaba. Um passo em falso, e o loop não está lá pra te proteger. Tudo o que te impedia de sofrer, de morrer, de recomeçar sem consequências, de ser cuidadoso, tudo isso deixa de existir e agora é você por você mesmo.
+Essa é uma decisão importante, e que deve ser tomada no momento certo. Um passo em falso e tudo se acaba. Um passo em falso, e o loop não está lá pra te proteger. Tudo o que te impedia de sofrer, de morrer e que te permitia recomeçar sem consequências, tudo isso deixa de existir e agora é você por você mesmo.
 
 Até que...
 

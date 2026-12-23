@@ -8,6 +8,7 @@ import { write } from "../emitters/helpers"
 import { BuildCtx, trieFromAllFiles } from "../../util/ctx"
 import { StaticResources } from "../../util/resources"
 import { render } from "preact-render-to-string"
+import { getLanguage, languages } from "../../util/translations"
 import { fromHtml } from "hast-util-from-html"
 import { Root as HtmlRoot } from "hast"
 
@@ -76,7 +77,10 @@ async function emitPage(
   resources: StaticResources,
   treeTransforms?: TreeTransform[],
 ) {
-  const cfg = ctx.cfg.configuration
+  // Traduções usam a interface (datas, tempo de leitura, sumário...) no próprio idioma.
+  const cfg = fileData.frontmatter?.lang
+    ? { ...ctx.cfg.configuration, locale: languages[getLanguage(fileData)].locale }
+    : ctx.cfg.configuration
   // For the 404 page, use an absolute base path so assets resolve correctly
   // when the hosting provider serves 404.html from any URL depth.
   // During local dev (--serve), the dev server strips baseDir itself and

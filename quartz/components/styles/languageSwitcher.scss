@@ -1,0 +1,48 @@
+@use "../../styles/variables.scss" as *;
+
+// O cabeçalho só contém o seletor de idioma; sem isto ele empurraria o título do post.
+.page-header > header:has(> .language-switcher) {
+  margin: 0;
+}
+
+.language-switcher {
+  position: absolute;
+  top: 2rem;
+  // Acompanha a borda direita da página, que tem no máximo 1500px e fica centralizada.
+  right: max(2rem, calc((100vw - 1500px) / 2 + 2rem));
+  z-index: 2;
+  display: flex;
+  gap: 0.6rem;
+
+  @media all and ($mobile) {
+    // No celular o topo já é ocupado por menu, busca e tema: o seletor vai logo abaixo.
+    position: static;
+    justify-content: flex-end;
+    margin: 0.75rem 0.25rem;
+  }
+
+  a {
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    color: var(--gray);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--tertiary);
+    }
+
+    &[aria-current] {
+      color: var(--secondary);
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.35em;
+    }
+  }
+}
+
+// Nas traduções, a trilha começa na página inicial do idioma ("Home"), não na raiz em
+// português, que apareceria antes dela como um segundo "Home".
+body[data-slug^="en/"] .breadcrumb-element:first-child,
+body[data-slug^="es/"] .breadcrumb-element:first-child {
+  display: none;
+}
